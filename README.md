@@ -24,7 +24,7 @@ With over a decade in crypto, from running mining operations (BTC, LTC, ETH) in 
 - Packpull - memecoin gacha and discovery on Solana
 - Cardex - pokemon and digital collectible gacha agent on Solana
 - FeeSweep - instantly view and claim fees across Solana launchpads
-- SolEnrich - Solana data enrichment agent, built for agentic commerce. Enhance your data calls for agents or LLMs for a low price using x402 (live in the Bags Hackathon)
+- SolEnrich - Solana data enrichment agent, built for agentic commerce. Enhance your data calls for agents or LLMs for a low price using x402 (Bags Hackathon top 100)
 - Parallax - x402 orchestration agent for Base market data
 - Polaris - AI coach to help you meet your chief goal, based on the Harada method (built for Encode hackathon)
 - Tidal-Finance - AI yield manager and DeFi visual canvas. Manage complex defi flows visually and with natural language to get the best yield across protocols
