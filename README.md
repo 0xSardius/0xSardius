@@ -1,6 +1,6 @@
 # 🌅 gm I’m Sardius
 
-Fullstack Onchain App Dev | AI Engineer | v0 Ambassador | Building Onchain Agentic Products
+AI & Onchain Solutions Engineer | Building SolEnrich (50+ endpoint Solana MCP + x402 API) | Co-author, U.S. Stablecoin Framework (americandac.com).
 
 ## Currently Building
 - SolEnrich - Solana data enrichment agent, built for agentic commerce. Enhance your data calls for agents or LLMs for a low price using x402 (live in Colosseum World's Fair)
