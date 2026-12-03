@@ -16,7 +16,7 @@
 * **[Tidal](https://github.com/0xSardius/tidal)** — AI DeFi yield manager and visual canvas for executing multi-protocol workflows via natural language.
 * **[Parallax](https://github.com/0xSardius/parallax)** — x402 orchestration agent for Base market data and automated onchain pipelines.
 * **[FeeSweep](https://github.com/0xSardius/feesweep)** — Automated fee discovery and claiming across Solana launchpads.
-* **Turbin3 Capstone** — Onchain Solana program and settlement architecture built in Rust and Anchor.
+* **Rug Royale** — EntertainmentFi 1v1 onchain Solana trading duels
 
 ---
 
@@ -28,11 +28,11 @@ Building onchain since 2017—spanning early BTC/LTC/ETH mining operations, DAO 
 
 * **Languages & APIs:** TypeScript, Python, SQL, Node.js, Next.js, REST APIs, Webhooks
 * **Onchain & Payments:** Solana, Rust / Anchor, Solidity, Base / EVM, x402, Coinbase CDP, Foundry, Dune Analytics
-* **AI & Agentic Systems:** Model Context Protocol (MCP), A2A, Vercel AI SDK, Claude Code, Coinbase AgentKit
+* **AI & Agentic Systems:** Model Context Protocol (MCP), A2A, Vercel AI SDK, Claude Code, Antigravity, Coinbase AgentKit
 
 ---
 
-[SolEnrich](https://solenrich.com) · [AmericanDac.com](https://americandac.com) · [X / Twitter](https://x.com/0xSardius) · [Farcaster](https://farcaster.xyz/sardius) · `0xSardius@gmail.com`
+[SolEnrich](https://solenrich.com) · [AmericanDac.com](https://americandac.com) · [X / Twitter](https://x.com/0xSardius) · `0xSardius@gmail.com`
 <!---
 0xSardius/0xSardius is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
