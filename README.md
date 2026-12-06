@@ -5,9 +5,9 @@
 
 ### Currently Building
 
-* **[SolEnrich](https://solenrich.com)** — Solana data enrichment API and hosted Streamable HTTP **MCP server** built for agentic commerce. 50+ pay-per-call **x402** endpoints (USDC on Solana & Base) giving LLMs and autonomous agents wallet due diligence, smart-money flows, risk verdicts, and cross-venue perps market structure (`npx skills add 0xSardius/solenrich --skill solenrich`).
+* **[SolEnrich](https://solenrich.com)** — Onchain intelligence suite for agentic commerce. Solana data enrichment API and hosted Streamable HTTP **MCP server** built for agentic commerce. 50+ pay-per-call **x402** endpoints (USDC on Solana & Base) giving LLMs and autonomous agents wallet due diligence, smart-money flows, risk verdicts, and cross-venue perps market structure (`npx skills add 0xSardius/solenrich --skill solenrich`).
 * **[Permitr](https://github.com/0xSardius/permitr)** — GENIUS Act compliance engine that verifies whether x402 stablecoin payments meet U.S. regulatory rules, generating automated audit reports for compliance teams and autonomous agents.
-* **[AmericanDac.com](https://americandac.com)** — Co-author of *From GENIUS Act to State Innovation: The U.S. Stablecoin Framework* (2026), translating federal stablecoin rules into onchain engineering architecture.
+* **[AnchorSign]** - Onchain docusign. Sign documents verifiably on Solana for $1 
 
 ---
 
